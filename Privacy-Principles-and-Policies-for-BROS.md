@@ -25,19 +25,19 @@ establishing easy-to-understand privacy principles is a useful first step. Polic
   * Email
   * Phone number
 * Why do we collect information?
-** Name information is collected, along with hours spent at BROS, to report volunteer effort. 
-** Email and Phone information is collected for contacting and coordinating
-** Name, email, and phone information is collected for fund raising efforts
+  * Name information is collected, along with hours spent at BROS, to report volunteer effort. 
+  * Email and Phone information is collected for contacting and coordinating
+  * Name, email, and phone information is collected for fund raising efforts
 * How is the information used?
-** Information is provided to funding agencies
+  * Information is provided to funding agencies
 * Who has access to the information?
-** BROS officers
-** BROS IT staff
+  * BROS officers
+  * BROS IT staff
 * Do we share the information we collect?
-** Information is provided to funding agencies
-** BROS does not sell your information to third parties
+  * Information is provided to funding agencies
+  * BROS does not sell your information to third parties
 * How long do we keep the information?
-** BROS retains information _forever_
+  * BROS retains information _forever_
 
 ### Citations:
 * http://wiredimpact.com/blog/nonprofit-privacy-policy/
