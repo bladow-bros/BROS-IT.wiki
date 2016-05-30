@@ -21,9 +21,9 @@ establishing easy-to-understand privacy principles is a useful first step. Polic
 # Privacy Policy 
 
 * What information we collect
-** Name of person
-** Email
-** Phone number
+  * Name of person
+  * Email
+  * Phone number
 * Why do we collect information?
 ** Name information is collected, along with hours spent at BROS, to report volunteer effort. 
 ** Email and Phone information is collected for contacting and coordinating
